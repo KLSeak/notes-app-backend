@@ -6,7 +6,7 @@ const {
   createNote,
   updateNote,
   deleteNote,
-} = require("../controllers/noteController");
+} = require("../controllers/notecontroller");
 
 const router = express.Router();
 router.use(auth);
